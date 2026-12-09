@@ -17,6 +17,9 @@ import document from 'assets/windowsIcons/308(16x16).png';
 import folderSmall from 'assets/windowsIcons/318(16x16).png';
 import menu from 'assets/windowsIcons/358(32x32).png';
 import folder from 'assets/windowsIcons/318(48x48).png';
+import globe from 'assets/windowsIcons/309(32x32).png';
+import notepad from 'assets/windowsIcons/327(32x32).png';
+import paint from 'assets/windowsIcons/680(32x32).png';
 import folderOpen from 'assets/windowsIcons/337(32x32).png';
 import disk from 'assets/windowsIcons/334(48x48).png';
 import cd from 'assets/windowsIcons/111(48x48).png';
@@ -217,9 +220,72 @@ function MyComputer({ onClose, onOpenApp }) {
           {/* SECTION ONE ----------------------------------------------------------------------------------------*/}
           <div className="com__content__right">
             <div className="com__content__right__card">
-              <div className="com__content__right__card__text">
-                folders coming soon! plz see resume for now
+              <div className="com__content__right__card__header">Capstone!</div>
+              <div className="com__content__right__card__content">
+                <div
+                  className="com__content__right__card__item"
+                  style={{ cursor: 'pointer' }}
+                  onClick={() => onOpenApp && onOpenApp('Capstone About Me')}
+                >
+                  <img
+                    src={paint}
+                    alt="paint"
+                    className="com__content__right__card__img"
+                  />
+                  <div className="com__content__right__card__img-container">
+                    <div className="com__content__right__card__text">
+                      About Me
+                    </div>
+                  </div>
+                </div>
+                <div
+                  className="com__content__right__card__item "
+                  style={{ cursor: 'pointer' }}
+                  onClick={() =>
+                    onOpenApp && onOpenApp('Capstone Project Entry')
+                  }
+                >
+                  <img
+                    src={globe}
+                    alt="globe"
+                    className="com__content__right__card__img"
+                  />
+                  <div className="com__content__right__card__img-container">
+                    <div className="com__content__right__card__text">
+                      Project Entry
+                    </div>
+                  </div>
+                </div>
+                <div
+                  className="com__content__right__card__item"
+                  style={{ cursor: 'pointer' }}
+                  onClick={() => onOpenApp && onOpenApp('Capstone Reflection')}
+                >
+                  <img
+                    src={notepad}
+                    alt="notepad"
+                    className="com__content__right__card__img"
+                  />
+                  <div className="com__content__right__card__img-container">
+                    <div className="com__content__right__card__text">
+                      Reflection
+                    </div>
+                  </div>
+                </div>
               </div>
+              <div className="com__content__right__card__text">
+                <p>
+                  The above are project requirements for my capstone course (˶ᵔ
+                  ᵕ ᵔ˶)
+                </p>
+                <br></br>
+                <p>
+                  i will update the folders below after finals (.◜◡◝) plz see
+                  resume for now
+                </p>
+                <br></br>
+              </div>
+              <div></div>
               <div className="com__content__right__card__header">
                 Personal & Collaborative Projects
               </div>

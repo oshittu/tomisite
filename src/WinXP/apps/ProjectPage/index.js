@@ -14,7 +14,12 @@ import home from 'assets/windowsIcons/home.png';
 import windows from 'assets/windowsIcons/windows.png';
 import dropdown from 'assets/windowsIcons/dropdown.png';
 
-function ProjectPage({ onClose, fileName = 'Project.html', ContentComponent }) {
+function ProjectPage({
+  onClose,
+  onOpenApp,
+  fileName = 'Project.html',
+  ContentComponent,
+}) {
   function onClickOptionItem(item) {
     if (item === 'Close') onClose();
     if (item === 'Print...') window.print();
@@ -94,7 +99,7 @@ function ProjectPage({ onClose, fileName = 'Project.html', ContentComponent }) {
       {/* 4. Scrollable HTML Article Body */}
       <div className="article__body">
         {ContentComponent ? (
-          <ContentComponent />
+          <ContentComponent onClose={onClose} onOpenApp={onOpenApp} />
         ) : (
           <p>No project content component provided.</p>
         )}

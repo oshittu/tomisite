@@ -1,4 +1,7 @@
 import ProjectPage from './ProjectPage';
+import BassAmp from './ProjectPage/BassAmp';
+import C_abtme from './ProjectPage/C_abtme';
+import C_Reflection from './ProjectPage/C_Reflection';
 import OKMR from './ProjectPage/OKMR';
 import FolderExplorer from './FolderExplorer';
 import PhotoViewer from './PhotoViewer';
@@ -23,9 +26,11 @@ import paintLarge from 'assets/windowsIcons/680(32x32).png';
 import paint from 'assets/windowsIcons/680(16x16).png';
 import email from 'assets/windowsIcons/887(32x32).png';
 import resumePdf from 'assets/pdfs/resume.pdf';
+import projectentryPdf from 'assets/pdfs/projectentry.pdf';
 import cutefortisdog from 'assets/tomipics/cutefortis.jpg';
 import litmuslastday from 'assets/tomipics/litmuslastday.jpg';
 import folder from 'assets/windowsIcons/318(48x48).png';
+import globe from 'assets/windowsIcons/309(32x32).png';
 
 const gen = () => {
   let id = -1;
@@ -49,7 +54,7 @@ Hiiii im tomi :) <3 <3 <3
 
 i love
   > electronics engineering
-  > running the IEEE
+  > running the UBCO IEEE
   > playing the bass guitar
   > snowboarding
   > community
@@ -145,8 +150,8 @@ credits to https://github.com/ShizukuIchi/winXP for the backbone of this webapp!
       icon: computer,
     },
     defaultSize: {
-      width: 660,
-      height: 550,
+      width: 850,
+      height: 625,
     },
     defaultOffset: {
       x: 250,
@@ -207,6 +212,10 @@ export const defaultIconState = [
 ];
 
 // THIS IS WHERE PRESETS ARE STORED.........---------------------
+// the order doesnt matter. this is a registry of launchable window templates
+//                          when smtg calls onOpenApp('smtgfromthislistbelow'),
+//                          winxp/index.js looks up appSettings['smtgfromlist']
+//                          and then dispatches ADD_APP with that object :D
 export const appSettings = {
   'Internet Explorer': {
     header: {
@@ -344,7 +353,7 @@ export const appSettings = {
     maximized: window.innerWidth < 800,
     multiInstance: true,
   },
-  'PDF Viewer': {
+  Resume: {
     header: {
       icon: iePaper,
       title: 'Resume - Internet Explorer',
@@ -439,6 +448,29 @@ export const appSettings = {
     maximized: window.innerWidth < 800,
     multiInstance: true,
   },
+  'Bass Amp': {
+    header: {
+      title: 'Bass_Amp.html - Internet Explorer',
+      icon: iePaper,
+    },
+    component: ProjectPage,
+    injectProps: {
+      fileName: 'Bass_Amp.html',
+      ContentComponent: BassAmp,
+    },
+    defaultSize: {
+      width: 780,
+      height: 600,
+    },
+    defaultOffset: {
+      x: 180,
+      y: 50,
+    },
+    resizable: true,
+    minimized: false,
+    maximized: window.innerWidth < 800,
+    multiInstance: true,
+  },
   'Personal Life': {
     header: { title: 'Personal Life', icon: folder },
     component: FolderExplorer,
@@ -451,7 +483,7 @@ export const appSettings = {
           icon: folder,
           url: 'https://youtu.be/9dSKe6M3BNM?si=7uUrdSGxVsld1bzp',
         },
-        { name: 'Fishing', icon: folder, url: 'https://github.com/...' },
+        { name: 'Fishing', icon: folder, app: 'PhotoGallery' },
       ],
     },
     defaultSize: {
@@ -466,6 +498,76 @@ export const appSettings = {
     minimized: false,
     maximized: window.innerWidth < 800,
     multiInstance: true,
+  },
+  'Capstone About Me': {
+    header: {
+      title: 'About Me.html - Internet Explorer',
+      icon: paint,
+    },
+    component: ProjectPage,
+    injectProps: {
+      fileName: 'abtme.html',
+      ContentComponent: C_abtme,
+    },
+    defaultSize: {
+      width: 780,
+      height: 850,
+    },
+    defaultOffset: {
+      x: 600,
+      y: 50,
+    },
+    resizable: true,
+    minimized: false,
+    maximized: window.innerWidth < 800,
+    multiInstance: true, // Allows opening side-by-side with other projects
+  },
+  'Capstone Project Entry': {
+    header: {
+      icon: iePaper,
+      title: 'Project Entry - Internet Explorer',
+    },
+    component: PDFViewer,
+    defaultSize: {
+      width: 750,
+      height: 850,
+    },
+    defaultOffset: {
+      x: 600,
+      y: 40,
+    },
+    injectProps: {
+      docUrl: projectentryPdf,
+      docTitle: 'projectentry.pdf',
+    },
+    resizable: true,
+    minimized: false,
+    maximized: window.innerWidth < 800,
+    multiInstance: false,
+  },
+
+  'Capstone Reflection': {
+    header: {
+      title: 'Reflection.html - Internet Explorer',
+      icon: notepad,
+    },
+    component: ProjectPage,
+    injectProps: {
+      fileName: 'abtme.html',
+      ContentComponent: C_Reflection,
+    },
+    defaultSize: {
+      width: 780,
+      height: 700,
+    },
+    defaultOffset: {
+      x: 600,
+      y: 50,
+    },
+    resizable: true,
+    minimized: false,
+    maximized: window.innerWidth < 800,
+    multiInstance: true, // Allows opening side-by-side with other projects
   },
 };
 
