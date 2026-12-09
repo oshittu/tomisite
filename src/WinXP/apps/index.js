@@ -42,45 +42,45 @@ const gen = () => {
 const genId = gen();
 const genIndex = gen();
 export const defaultAppState = [
-  {
-    component: Notepad,
-    header: {
-      title: 'Welcome!!!!!',
-      icon: notepadLarge,
-    },
-    injectProps: {
-      initialText: `    
-Hiiii im tomi :) <3 <3 <3
+  //   {
+  //     component: Notepad,
+  //     header: {
+  //       title: 'Welcome!!!!!',
+  //       icon: notepadLarge,
+  //     },
+  //     injectProps: {
+  //       initialText: `
+  // Hiiii im tomi :) <3 <3 <3
 
-i love
-  > electronics engineering
-  > running the UBCO IEEE
-  > playing the bass guitar
-  > snowboarding
-  > community
+  // i love
+  //   > electronics engineering
+  //   > running the UBCO IEEE
+  //   > playing the bass guitar
+  //   > snowboarding
+  //   > community
 
-plz click the desktop icons to learn more abt me 
+  // plz click the desktop icons to learn more abt me
 
-as i have more freetime i will make the site more integrated <3 
-for now plz check out my resume!
+  // as i have more freetime i will make the site more integrated <3
+  // for now plz check out my resume!
 
-credits to https://github.com/ShizukuIchi/winXP for the backbone of this webapp!!!! cuz i am not a graphic designer Lol... </3
-`,
-    },
-    defaultSize: {
-      width: 670,
-      height: 500,
-    },
-    defaultOffset: {
-      x: 500,
-      y: 100,
-    },
-    resizable: true,
-    minimized: false,
-    maximized: window.innerWidth < 800,
-    id: genId(),
-    zIndex: genIndex(),
-  },
+  // credits to https://github.com/ShizukuIchi/winXP for the backbone of this webapp!!!! cuz i am not a graphic designer Lol... </3
+  // `,
+  //     },
+  //     defaultSize: {
+  //       width: 670,
+  //       height: 500,
+  //     },
+  //     defaultOffset: {
+  //       x: 500,
+  //       y: 100,
+  //     },
+  //     resizable: true,
+  //     minimized: false,
+  //     maximized: window.innerWidth < 800,
+  //     id: genId(),
+  //     zIndex: genIndex(),
+  //   },
   /*
   {
     component: InternetExplorer,
