@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/tomisite/static/css/main.f012863c.css",
-    "main.js": "/tomisite/static/js/main.82a771fd.js",
+    "main.js": "/tomisite/static/js/main.a7a8b7a8.js",
     "static/media/litmuslastday.jpg": "/tomisite/static/media/litmuslastday.5a90fde90b2a73a84f1e.jpg",
     "static/media/me2.png": "/tomisite/static/media/me2.70d80efa0215f91b1ff0.png",
     "static/media/me.png": "/tomisite/static/media/me.21fededaf82f045763ea.png",
@@ -19,10 +19,10 @@
     "index.html": "/tomisite/index.html",
     "static/media/find.svg": "/tomisite/static/media/find.303b87f499358979b1c66a3da1584e67.svg",
     "main.f012863c.css.map": "/tomisite/static/css/main.f012863c.css.map",
-    "main.82a771fd.js.map": "/tomisite/static/js/main.82a771fd.js.map"
+    "main.a7a8b7a8.js.map": "/tomisite/static/js/main.a7a8b7a8.js.map"
   },
   "entrypoints": [
     "static/css/main.f012863c.css",
-    "static/js/main.82a771fd.js"
+    "static/js/main.a7a8b7a8.js"
   ]
 }
