@@ -29,6 +29,7 @@ import resumePdf from 'assets/pdfs/resume.pdf';
 import projectentryPdf from 'assets/pdfs/projectentry.pdf';
 import cutefortisdog from 'assets/tomipics/cutefortis.jpg';
 import litmuslastday from 'assets/tomipics/litmuslastday.jpg';
+import litmusLogo from 'assets/windowsIcons/Litmus.png';
 import folder from 'assets/windowsIcons/318(48x48).png';
 import globe from 'assets/windowsIcons/309(32x32).png';
 
@@ -154,7 +155,7 @@ export const defaultAppState = [
       height: 625,
     },
     defaultOffset: {
-      x: 250,
+      x: 230,
       y: 40,
     },
     resizable: true,
@@ -283,12 +284,12 @@ export const appSettings = {
     },
     component: MyComputer,
     defaultSize: {
-      width: 700,
-      height: 500,
+      width: 850,
+      height: 625,
     },
     defaultOffset: {
-      x: 260,
-      y: 50,
+      x: 230,
+      y: 40,
     },
     resizable: true,
     minimized: false,
@@ -411,6 +412,7 @@ export const appSettings = {
     injectProps: {
       imgUrl: litmuslastday,
       imgTitle: 'litmuslastday.jpg',
+      overlayLogo: litmusLogo,
     },
     defaultSize: {
       width: 700,
@@ -514,7 +516,7 @@ export const appSettings = {
       height: 850,
     },
     defaultOffset: {
-      x: 600,
+      x: 160,
       y: 50,
     },
     resizable: true,
@@ -533,7 +535,7 @@ export const appSettings = {
       height: 850,
     },
     defaultOffset: {
-      x: 600,
+      x: 160,
       y: 40,
     },
     injectProps: {
@@ -561,7 +563,7 @@ export const appSettings = {
       height: 700,
     },
     defaultOffset: {
-      x: 600,
+      x: 160,
       y: 50,
     },
     resizable: true,

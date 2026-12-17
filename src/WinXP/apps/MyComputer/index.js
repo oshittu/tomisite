@@ -1,5 +1,5 @@
 import React from 'react';
-import styled from 'styled-components';
+import styled, { keyframes } from 'styled-components';
 
 import { WindowDropDowns } from 'components';
 import dropDownData from './dropDownData';
@@ -353,7 +353,7 @@ function MyComputer({ onClose, onOpenApp }) {
 
                 {/* Litmus Card */}
                 <div
-                  className="com__content__right__card__item"
+                  className="com__content__right__card__item com__content__right__card__item--litmus"
                   style={{ cursor: 'pointer' }}
                   onClick={() => onOpenApp && onOpenApp('litmuslastday')}
                 >
@@ -445,6 +445,24 @@ function MyComputer({ onClose, onOpenApp }) {
     </Div>
   );
 }
+
+const litmusHoverTilt = keyframes`
+  0% {
+    transform: rotate(0deg);
+    animation-timing-function: cubic-bezier(0.61, 1, 0.88, 1);
+  }
+  25% {
+    transform: rotate(-10deg);
+    animation-timing-function: cubic-bezier(0.37, 0, 0.63, 1);
+  }
+  75% {
+    transform: rotate(10deg);
+    animation-timing-function: cubic-bezier(0.12, 0, 0.39, 0);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+`;
 
 const Div = styled.div`
   height: 100%;
@@ -799,6 +817,14 @@ const Div = styled.div`
     color: #2b72ff;
     text-decoration: underline;
   }
+  .com__content__right__card__item--litmus {
+    .com__content__right__card__img {
+      transform-origin: center center;
+    }
+    &:hover .com__content__right__card__img {
+      animation: ${litmusHoverTilt} 2.2s infinite;
+    }
+  }
   .com__content__right__card--me {
     .com__content__right__card__header:after,
     .com__content__right__card__header {
@@ -828,6 +854,21 @@ const Div = styled.div`
     &:hover .com__content__right__card__text {
       transform: scale(1.2);
       transition-timing-function: cubic-bezier(0.23, 1.93, 0.59, -0.15);
+    }
+  }
+  @media (max-width: 600px) {
+    .com__content__left {
+      display: none;
+    }
+    .com__content__right__card__header {
+      width: 100%;
+      max-width: 300px;
+    }
+    .com__content__right__card__item {
+      width: 100%;
+    }
+    .com__content__right__card__text {
+      white-space: normal;
     }
   }
 `;
