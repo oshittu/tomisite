@@ -218,10 +218,13 @@ function WinXP() {
   function onDoubleClickIcon(title, component) {
     const appSetting =
       appSettings[title] ||
+      appSettings[component] ||
       Object.values(appSettings).find(
         setting => setting.component === component,
       );
-    dispatch({ type: ADD_APP, payload: appSetting });
+    if (appSetting) {
+      dispatch({ type: ADD_APP, payload: appSetting });
+    }
   }
   const onOpenApp = useCallback(appName => {
     const appSetting = appSettings[appName];

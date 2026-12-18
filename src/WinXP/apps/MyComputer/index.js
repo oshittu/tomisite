@@ -34,6 +34,7 @@ import OKMR from 'assets/windowsIcons/OKMR.png';
 import LinkedIn from 'assets/windowsIcons/LinkedIn.png';
 import FortisBC from 'assets/windowsIcons/FBC.png';
 import Litmus from 'assets/windowsIcons/Litmus.png';
+import tomisiteQR from 'assets/tomipics/tomisiteQR.png';
 
 function MyComputer({ onClose, onOpenApp }) {
   function onClickOptionItem(item) {
@@ -273,7 +274,10 @@ function MyComputer({ onClose, onOpenApp }) {
                   </div>
                 </div>
               </div>
-              <div className="com__content__right__card__text">
+              <div
+                className="com__content__right__card__text"
+                style={{ paddingLeft: '22px' }}
+              >
                 <p>
                   The above are project requirements for my capstone course (˶ᵔ
                   ᵕ ᵔ˶)
@@ -290,7 +294,11 @@ function MyComputer({ onClose, onOpenApp }) {
                 Personal & Collaborative Projects
               </div>
               <div className="com__content__right__card__content">
-                <div className="com__content__right__card__item">
+                <div
+                  className="com__content__right__card__item"
+                  style={{ cursor: 'pointer' }}
+                  onClick={() => onOpenApp && onOpenApp('CircuitDesignFolder')}
+                >
                   <img
                     src={folder}
                     alt="folder"
@@ -302,7 +310,13 @@ function MyComputer({ onClose, onOpenApp }) {
                     </div>
                   </div>
                 </div>
-                <div className="com__content__right__card__item">
+                <div
+                  className="com__content__right__card__item"
+                  style={{ cursor: 'pointer' }}
+                  onClick={() =>
+                    onOpenApp && onOpenApp('MicrocontrollerProjects')
+                  }
+                >
                   <img
                     src={folder}
                     alt="folder"
@@ -310,11 +324,15 @@ function MyComputer({ onClose, onOpenApp }) {
                   />
                   <div className="com__content__right__card__img-container">
                     <div className="com__content__right__card__text">
-                      Microcontroller Projects
+                      Microcontroller (+SW) Projects
                     </div>
                   </div>
                 </div>
-                <div className="com__content__right__card__item">
+                {/* <div
+                  className="com__content__right__card__item"
+                  style={{ cursor: 'pointer' }}
+                  onClick={() => onOpenApp && onOpenApp('sillyprojects')}
+                >
                   <img
                     src={folder}
                     alt="folder"
@@ -322,10 +340,10 @@ function MyComputer({ onClose, onOpenApp }) {
                   />
                   <div className="com__content__right__card__img-container">
                     <div className="com__content__right__card__text">
-                      Software Engineering
+                      silly projects
                     </div>
                   </div>
-                </div>
+                </div> */}
               </div>
             </div>
             <div className="com__content__right__card">
@@ -437,6 +455,19 @@ function MyComputer({ onClose, onOpenApp }) {
                   />
                   <div className="com__content__right__card__text">Github</div>
                 </a>
+                <div className="com__content__right__card__item">
+                  <img
+                    src={tomisiteQR}
+                    alt="tomisiteQR"
+                    style={{ width: 65, height: 65 }}
+                    className="com__content__right__card__img"
+                  />
+                  <div className="com__content__right__card__img-container">
+                    <div className="com__content__right__card__text">
+                      tomisite QR Code!
+                    </div>
+                  </div>
+                </div>
               </div>
             </div>
           </div>

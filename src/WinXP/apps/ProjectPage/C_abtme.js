@@ -5,6 +5,7 @@ import selfie from 'assets/tomipics/me2.png';
 import folder from 'assets/windowsIcons/318(48x48).png';
 import LinkedIn from 'assets/windowsIcons/LinkedIn.png';
 import logo from 'assets/github-logo.png';
+import musicfolder from 'assets/windowsIcons/288(32x32).png';
 
 export default function C_abtme({ onClose, onOpenApp }) {
   return (
@@ -64,7 +65,7 @@ export default function C_abtme({ onClose, onOpenApp }) {
         <div className="topright">
           <div className="image-card" style={{ width: '200px' }}>
             <img src={selfie} alt="tomi in montreal" />
-            <span>montreal in the summer (.◜ᴗ◝.) </span>
+            <span>i went to mtl in the summer (.◜ᴗ◝.) </span>
           </div>
           <div className="com__content__right__card__content">
             <a
@@ -119,6 +120,24 @@ export default function C_abtme({ onClose, onOpenApp }) {
           <div
             className="com__content__right__card__item"
             style={{ cursor: 'pointer' }}
+            onClick={() => onOpenApp && onOpenApp('GuitarTuner')}
+          >
+            <img
+              src={musicfolder}
+              alt="musicfolder"
+              className="com__content__right__card__img"
+            />
+            <div className="com__content__right__card__img-container">
+              <div className="com__content__right__card__text">
+                Guitar Tuner!
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="col3">
+          <div
+            className="com__content__right__card__item"
+            style={{ cursor: 'pointer' }}
             onClick={() => onOpenApp && onOpenApp('OKMR')}
           >
             <img
@@ -130,9 +149,6 @@ export default function C_abtme({ onClose, onOpenApp }) {
               <div className="com__content__right__card__text">OKMR</div>
             </div>
           </div>
-        </div>
-        <div className="col3">
-          {/*should prolly put that projects summary here*/}
         </div>
       </div>
     </Div>

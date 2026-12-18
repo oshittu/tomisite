@@ -19,6 +19,7 @@ function ProjectPage({
   onOpenApp,
   fileName = 'Project.html',
   ContentComponent,
+  htmlUrl,
 }) {
   function onClickOptionItem(item) {
     if (item === 'Close') onClose();
@@ -96,14 +97,20 @@ function ProjectPage({
         </div>
       </section>
 
-      {/* 4. Scrollable HTML Article Body */}
-      <div className="article__body">
-        {ContentComponent ? (
-          <ContentComponent onClose={onClose} onOpenApp={onOpenApp} />
-        ) : (
-          <p>No project content component provided.</p>
-        )}
-      </div>
+      {/* 4. Full-bleed HTML iframe or Scrollable HTML Article Body */}
+      {htmlUrl ? (
+        <div className="article__iframe-wrap">
+          <iframe className="article__iframe" src={htmlUrl} title={fileName} />
+        </div>
+      ) : (
+        <div className="article__body">
+          {ContentComponent ? (
+            <ContentComponent onClose={onClose} onOpenApp={onOpenApp} />
+          ) : (
+            <p>No project content component provided.</p>
+          )}
+        </div>
+      )}
 
       {/* 5. XP Footer */}
       <footer className="ie__footer">
@@ -245,6 +252,20 @@ const Div = styled.div`
       height: 95%;
       margin-right: 3px;
     }
+  }
+
+  .article__iframe-wrap {
+    flex: 1;
+    width: 100%;
+    overflow: hidden;
+    background-color: #fff;
+  }
+
+  .article__iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
   }
 
   /* ----------------------------------------------------

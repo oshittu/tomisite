@@ -3,6 +3,8 @@ import BassAmp from './ProjectPage/BassAmp';
 import C_abtme from './ProjectPage/C_abtme';
 import C_Reflection from './ProjectPage/C_Reflection';
 import OKMR from './ProjectPage/OKMR';
+import GuitarTuner from './ProjectPage/GuitarTuner';
+import SpotifyController from './ProjectPage/SpotifyController';
 import FolderExplorer from './FolderExplorer';
 import PhotoViewer from './PhotoViewer';
 import PDFViewer from './PDFViewer';
@@ -32,6 +34,9 @@ import litmuslastday from 'assets/tomipics/litmuslastday.jpg';
 import litmusLogo from 'assets/windowsIcons/Litmus.png';
 import folder from 'assets/windowsIcons/318(48x48).png';
 import globe from 'assets/windowsIcons/309(32x32).png';
+import musicfolder from 'assets/windowsIcons/288(32x32).png';
+import reelfolder from 'assets/windowsIcons/551(32x32).png';
+import digitalfolder from 'assets/windowsIcons/358(32x32).png';
 
 const gen = () => {
   let id = -1;
@@ -152,7 +157,7 @@ export const defaultAppState = [
     },
     defaultSize: {
       width: 850,
-      height: 625,
+      height: 650,
     },
     defaultOffset: {
       x: 230,
@@ -185,8 +190,8 @@ export const defaultIconState = [
   {
     id: 2,
     icon: paintLarge,
-    title: 'Personal Life',
-    component: FolderExplorer,
+    title: 'About Me',
+    component: 'Capstone About Me',
     isFocus: false,
   },
   /*{
@@ -285,7 +290,7 @@ export const appSettings = {
     component: MyComputer,
     defaultSize: {
       width: 850,
-      height: 625,
+      height: 650,
     },
     defaultOffset: {
       x: 230,
@@ -362,7 +367,7 @@ export const appSettings = {
     component: PDFViewer,
     defaultSize: {
       width: 750,
-      height: 600,
+      height: 800,
     },
     defaultOffset: {
       x: 150,
@@ -438,8 +443,8 @@ export const appSettings = {
       ContentComponent: OKMR,
     },
     defaultSize: {
-      width: 780,
-      height: 600,
+      width: 800,
+      height: 780,
     },
     defaultOffset: {
       x: 180,
@@ -570,6 +575,188 @@ export const appSettings = {
     minimized: false,
     maximized: window.innerWidth < 800,
     multiInstance: true, // Allows opening side-by-side with other projects
+  },
+  CircuitDesignFolder: {
+    header: { title: 'Circuit Design Projects', icon: folder },
+    component: FolderExplorer,
+    injectProps: {
+      title: 'Various Projects! & more to be added...',
+      items: [
+        {
+          name: 'CMOS & VLSI Design (Cadence)',
+          icon: reelfolder,
+          app: 'VLSIFolder',
+        },
+        {
+          name: 'Guitar Tuner! (Analog circuit design)',
+          icon: musicfolder,
+          app: 'GuitarTuner',
+        },
+        {
+          name: 'TBA - OKMR Power Distribution Board (Altium)',
+          icon: folder,
+          app: 'OKMR',
+        },
+      ],
+    },
+    defaultSize: {
+      width: 800,
+      height: 500,
+    },
+    defaultOffset: {
+      x: 260,
+      y: 50,
+    },
+    resizable: true,
+    minimized: false,
+    maximized: window.innerWidth < 800,
+    multiInstance: true,
+  },
+  VLSIFolder: {
+    header: { title: 'CMOS & VLSI Design', icon: folder },
+    component: FolderExplorer,
+    injectProps: {
+      title: 'Technical Documents',
+      items: [
+        {
+          name: 'Final Project Report (3-Bit Full Adder in Cadence)',
+          icon: folder,
+          app: 'VLSI466',
+        },
+      ],
+    },
+    defaultSize: {
+      width: 800,
+      height: 500,
+    },
+    defaultOffset: {
+      x: 260,
+      y: 50,
+    },
+    resizable: true,
+    minimized: false,
+    maximized: window.innerWidth < 800,
+    multiInstance: true,
+  },
+  VLSI466: {
+    header: {
+      title: 'VLSI466.html - Internet Explorer',
+      icon: iePaper,
+    },
+    component: ProjectPage,
+    injectProps: {
+      fileName: 'VLSI466.html',
+      htmlUrl: `${process.env.PUBLIC_URL}/projects/vlsi466/index.html`,
+    },
+    defaultSize: { width: 780, height: 800 },
+    defaultOffset: { x: 180, y: 50 },
+    resizable: true,
+    minimized: false,
+    maximized: window.innerWidth < 800,
+    multiInstance: true,
+  },
+  GuitarTuner: {
+    header: {
+      title: 'GUITAR TUNER!!!',
+      icon: paint,
+    },
+    component: ProjectPage,
+    injectProps: {
+      fileName: 'GuitarTuner.html',
+      ContentComponent: GuitarTuner,
+    },
+    defaultSize: {
+      width: 780,
+      height: 850,
+    },
+    defaultOffset: {
+      x: 160,
+      y: 50,
+    },
+    resizable: true,
+    minimized: false,
+    maximized: window.innerWidth < 800,
+    multiInstance: true, // Allows opening side-by-side with other projects
+  },
+  MicrocontrollerProjects: {
+    header: { title: 'Microcontroller Projects!!', icon: folder },
+    component: FolderExplorer,
+    injectProps: {
+      title: 'updates coming soon...',
+      items: [
+        {
+          name: 'Spotify Controller',
+          icon: musicfolder,
+          app: 'SpotifyController',
+        },
+      ],
+    },
+    defaultSize: {
+      width: 800,
+      height: 500,
+    },
+    defaultOffset: {
+      x: 260,
+      y: 50,
+    },
+    resizable: true,
+    minimized: false,
+    maximized: window.innerWidth < 800,
+    multiInstance: true,
+  },
+  SpotifyController: {
+    header: {
+      title: 'SpotifyController',
+      icon: paint,
+    },
+    component: ProjectPage,
+    injectProps: {
+      fileName: 'SpotifyController.html',
+      ContentComponent: SpotifyController,
+    },
+    defaultSize: {
+      width: 780,
+      height: 850,
+    },
+    defaultOffset: {
+      x: 160,
+      y: 50,
+    },
+    resizable: true,
+    minimized: false,
+    maximized: window.innerWidth < 800,
+    multiInstance: true, // Allows opening side-by-side with other projects
+  },
+  sillyprojects: {
+    header: { title: 'Microcontroller Projects!!', icon: folder },
+    component: FolderExplorer,
+    injectProps: {
+      title: '( ˶´ ᵕ `˶ )',
+      items: [
+        {
+          name: 'monkey thinking joystick',
+          icon: folder,
+          app: 'DNEyet',
+        },
+        {
+          name: 'forgot password',
+          icon: folder,
+          app: 'DNEyet',
+        },
+      ],
+    },
+    defaultSize: {
+      width: 800,
+      height: 500,
+    },
+    defaultOffset: {
+      x: 260,
+      y: 50,
+    },
+    resizable: true,
+    minimized: false,
+    maximized: window.innerWidth < 800,
+    multiInstance: true,
   },
 };
 
