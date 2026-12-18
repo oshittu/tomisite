@@ -444,7 +444,7 @@ export const appSettings = {
     },
     defaultSize: {
       width: 800,
-      height: 780,
+      height: 600,
     },
     defaultOffset: {
       x: 180,
@@ -518,7 +518,7 @@ export const appSettings = {
     },
     defaultSize: {
       width: 780,
-      height: 850,
+      height: 600,
     },
     defaultOffset: {
       x: 160,
@@ -537,7 +537,7 @@ export const appSettings = {
     component: PDFViewer,
     defaultSize: {
       width: 750,
-      height: 850,
+      height: 600,
     },
     defaultOffset: {
       x: 160,
@@ -565,7 +565,7 @@ export const appSettings = {
     },
     defaultSize: {
       width: 780,
-      height: 700,
+      height: 600,
     },
     defaultOffset: {
       x: 160,
@@ -648,7 +648,7 @@ export const appSettings = {
       fileName: 'VLSI466.html',
       htmlUrl: `${process.env.PUBLIC_URL}/projects/vlsi466/index.html`,
     },
-    defaultSize: { width: 780, height: 800 },
+    defaultSize: { width: 780, height: 600 },
     defaultOffset: { x: 180, y: 50 },
     resizable: true,
     minimized: false,
@@ -667,7 +667,7 @@ export const appSettings = {
     },
     defaultSize: {
       width: 780,
-      height: 850,
+      height: 600,
     },
     defaultOffset: {
       x: 160,
@@ -716,7 +716,7 @@ export const appSettings = {
     },
     defaultSize: {
       width: 780,
-      height: 850,
+      height: 600,
     },
     defaultOffset: {
       x: 160,
