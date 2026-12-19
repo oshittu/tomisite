@@ -44,13 +44,11 @@ export default function C_abtme({ onClose, onOpenApp }) {
                   On my christmas wishlist is a Raspberry Pi, ESP32 Dev board, a
                   flipper zero and a 5v boost converter module
                   <p>
-                    <strong>
-                      <small>
-                        plus lab equipment (oscilliscope, power supply, logic
-                        analyser, multimeters, etc)... im so sad i wont have
-                        anymore lab equipment access once i graduate ˊᴖˋ
-                      </small>
-                    </strong>
+                    <small>
+                      plus lab equipment (oscilliscope, power supply, logic
+                      analyser, multimeters, etc)... im so sad i wont have
+                      anymore lab equipment access once i graduate ˊᴖˋ
+                    </small>
                   </p>
                 </small>
               </p>
