@@ -6,6 +6,7 @@ import stage2 from 'assets/tomipics/guitartuner/stage2.jpg';
 import stage2spice from 'assets/tomipics/guitartuner/stage2spice.jpg';
 import stage2inout from 'assets/tomipics/guitartuner/stage2spice2.jpg';
 import beautifulwave from 'assets/tomipics/guitartuner/beautifulwave.png';
+import stage2IRLoutput from 'assets/tomipics/guitartuner/stage2IRLoutput.jpg';
 import folder from 'assets/windowsIcons/318(48x48).png';
 import LinkedIn from 'assets/windowsIcons/LinkedIn.png';
 import logo from 'assets/github-logo.png';
@@ -13,7 +14,7 @@ import logo from 'assets/github-logo.png';
 export default function C_abtme({ onClose, onOpenApp }) {
   return (
     <Div>
-      <h1>i designed a guitar tuner that only tunes G (98Hz)</h1>
+      <h1>i am designing a guitar tuner that only tunes G (98Hz)</h1>
       <p>
         but why would i design such a useless guitar tuner that it only tunes to
         one note and uses 2 LEDs to do it?!?! because its a lot of fun and its
@@ -22,8 +23,12 @@ export default function C_abtme({ onClose, onOpenApp }) {
         you!
       </p>
       <p>
-        i am also actively working on this project, so ill be fixing mistakes as
-        i go!
+        i am actively working on this project, and everytime i make progress on
+        it i recognize the mistakes i made last time! ill be continually
+        updating this page as i go, like a blog.
+      </p>
+      <p>
+        <strong>Last Update: </strong>Dec 19th 2026
       </p>
       <h2>LTSpice Model!</h2>
       <div className="image-card" style={{ marginBottom: '14px' }}>
@@ -41,10 +46,6 @@ export default function C_abtme({ onClose, onOpenApp }) {
           the HPF design). But Vs will grow an additional branch that mirrors
           the one shown, but with a LPF stage (fc @ like 105Hz) instead of HPF
           (target fc currently @ 90Hz).
-        </li>
-        <li style={{ marginBottom: '6px' }}>
-          ik 'peak detector' is more accurate than 'envelop detector' when
-          describing my rectifying stage :,( ill be correcting it
         </li>
       </div>
       <ul
@@ -66,7 +67,8 @@ export default function C_abtme({ onClose, onOpenApp }) {
               Op-amps: <strong>Vsource = 9V</strong>
             </li>
             <li>
-              Also op-amps: <strong>Vref ≈ 4.5V</strong> (for the swing...)
+              Also op-amps: <strong>Vref ≈ 4.5V</strong> (centering the
+              swing...)
             </li>
             <ul style={{ paddingLeft: '22px' }}>
               <li>im using a 9V rectangle battery</li>
@@ -104,9 +106,9 @@ export default function C_abtme({ onClose, onOpenApp }) {
             >
               <img src={beautifulwave} alt="oscilliscope pic" />
               <span>
-                <strong>MIC INPUT SIGNAL SAMPLING</strong> i was playing a
-                [60Hz?] hum youtube video from my phone into the mic and this is
-                what the oscilliscope read. Notice the voltage swings ~ 300mVpp.
+                <strong>MIC INPUT SIGNAL SAMPLING</strong> i was playing a 400Hz
+                hum youtube video from my phone into the mic and this is what
+                the oscilliscope read. Notice the voltage swings ~ 300mVpp.
                 That's my input signal voltage.
               </span>
             </div>
@@ -130,9 +132,8 @@ export default function C_abtme({ onClose, onOpenApp }) {
           </span>
         </div>
         <p>
-          next im going to validate my circuit by comparing my measured output
-          to my simulated output (such an unsatisfying place to stop but i think
-          i had a midterm or an assignment or smtg T_T)
+          next i validate my circuit by comparing my measured output to my
+          simulated output
         </p>
         <div
           className="image-card"
@@ -146,16 +147,35 @@ export default function C_abtme({ onClose, onOpenApp }) {
             src={stage2inout}
             alt="spice input signal modeled after oscilliscope"
           />
-          <span>the same 300mVpp is being simulated here (probed at Vmic)</span>
+          <span>
+            <strong>green = in, blue = out </strong>the same 300mVpp is being
+            simulated here (probed at Vmic)
+          </span>
         </div>
       </ul>
-      <p>more coming soon :D </p>
-      {/* <h2>Breadboard Prototyping</h2>
-      <h3>Stage 2 Physical Assembly</h3>
-
-      <h3>Confirmed Desired Output Wave 😍</h3>
+      <p>now take a look at my oscilliscope reading for the output!!!! </p>
+      <div
+        className="image-card"
+        style={{
+          margin: '0 auto 14px',
+          width: '600px',
+          maxWidth: '100%',
+        }}
+      >
+        <img src={stage2IRLoutput} alt="prototype output signal" />
+        <span>
+          <strong>centered at ~ 4.5V, swinging ~1.38Vpk/2.76Vpp </strong> yayyy
+          i have validated the expected output behaviour of the circuit
+        </span>
+      </div>
+      <h3>Stage 3 - 'Bandpass' Filtering and LED Output </h3>
+      <p>coming soon... </p>
+      <div></div>
       <h2>PCB Prototype</h2>
-      <p>coming soon... maybe... </p> */}
+      <p>
+        since ill be flying back home for winter break (no more lab equipment
+        access (╥﹏╥) ) im hoping to start designing the PCB (Altium)!
+      </p>
     </Div>
   );
 }
