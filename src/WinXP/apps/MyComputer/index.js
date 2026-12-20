@@ -394,14 +394,20 @@ function MyComputer({ onClose, onOpenApp }) {
                 Clubs and Collaborative Projects
               </div>
               <div className="com__content__right__card__content">
-                <div className="com__content__right__card__item">
+                <div
+                  className="com__content__right__card__item"
+                  style={{ cursor: 'pointer' }}
+                  onClick={() => onOpenApp && onOpenApp('IEEEPage')}
+                >
                   <img
                     src={IEEE}
                     alt="IEEE"
                     className="com__content__right__card__img"
                   />
                   <div className="com__content__right__card__img-container">
-                    <div className="com__content__right__card__text">IEEE</div>
+                    <div className="com__content__right__card__text link">
+                      IEEE
+                    </div>
                   </div>
                 </div>
                 <div

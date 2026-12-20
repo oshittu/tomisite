@@ -5,6 +5,7 @@ import C_Reflection from './ProjectPage/C_Reflection';
 import OKMR from './ProjectPage/OKMR';
 import GuitarTuner from './ProjectPage/GuitarTuner';
 import SpotifyController from './ProjectPage/SpotifyController';
+import IEEE from './ProjectPage/IEEE';
 import FolderExplorer from './FolderExplorer';
 import PhotoViewer from './PhotoViewer';
 import PDFViewer from './PDFViewer';
@@ -757,6 +758,29 @@ export const appSettings = {
     minimized: false,
     maximized: window.innerWidth < 800,
     multiInstance: true,
+  },
+  IEEEPage: {
+    header: {
+      title: 'UBCO IEEE Student Branch',
+      icon: paint,
+    },
+    component: ProjectPage,
+    injectProps: {
+      fileName: 'UBCOIEEE.html',
+      ContentComponent: IEEE,
+    },
+    defaultSize: {
+      width: 780,
+      height: 600,
+    },
+    defaultOffset: {
+      x: 160,
+      y: 50,
+    },
+    resizable: true,
+    minimized: false,
+    maximized: window.innerWidth < 800,
+    multiInstance: true, // Allows opening side-by-side with other projects
   },
 };
 
