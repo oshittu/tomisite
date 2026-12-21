@@ -2,6 +2,7 @@ import ProjectPage from './ProjectPage';
 import BassAmp from './ProjectPage/BassAmp';
 import C_abtme from './ProjectPage/C_abtme';
 import C_Reflection from './ProjectPage/C_Reflection';
+import FortisBC from './ProjectPage/FortisBC';
 import OKMR from './ProjectPage/OKMR';
 import GuitarTuner from './ProjectPage/GuitarTuner';
 import SpotifyController from './ProjectPage/SpotifyController';
@@ -406,6 +407,29 @@ export const appSettings = {
     minimized: false,
     maximized: window.innerWidth < 800,
     multiInstance: true, // true = can open multiple copies; false = single window
+  },
+  FBCpage: {
+    header: {
+      title: 'Distribution Planning Co-op',
+      icon: Winamp,
+    },
+    component: ProjectPage,
+    injectProps: {
+      fileName: 'FortisBC.html',
+      ContentComponent: FortisBC,
+    },
+    defaultSize: {
+      width: 780,
+      height: 600,
+    },
+    defaultOffset: {
+      x: 180,
+      y: 50,
+    },
+    resizable: true,
+    minimized: false,
+    maximized: window.innerWidth < 800,
+    multiInstance: true,
   },
   // litmus office photo
   litmuslastday: {

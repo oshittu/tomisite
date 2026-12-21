@@ -355,7 +355,7 @@ function MyComputer({ onClose, onOpenApp }) {
                 <div
                   className="com__content__right__card__item"
                   style={{ cursor: 'pointer' }}
-                  onClick={() => onOpenApp && onOpenApp('cutefortisdog')}
+                  onClick={() => onOpenApp && onOpenApp('FBCpage')}
                 >
                   <img
                     src={FortisBC}
