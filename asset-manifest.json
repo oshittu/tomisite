@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/tomisite/static/css/main.f012863c.css",
-    "main.js": "/tomisite/static/js/main.ea4ccc05.js",
+    "main.js": "/tomisite/static/js/main.e3972594.js",
     "static/media/SpotifyControllerDemo.gif": "/tomisite/static/media/SpotifyControllerDemo.e4f36b14752136bf4840.gif",
     "static/media/beautifulwave.png": "/tomisite/static/media/beautifulwave.fc82e8b8af3c78264b19.png",
     "static/media/litmuslastday.jpg": "/tomisite/static/media/litmuslastday.5a90fde90b2a73a84f1e.jpg",
@@ -22,14 +22,14 @@
     "static/media/all-programs.ico": "/tomisite/static/media/all-programs.bcaf5973986a068c6a92.ico",
     "static/media/restore.ico": "/tomisite/static/media/restore.13115734763eedd58881.ico",
     "static/media/view-info.ico": "/tomisite/static/media/view-info.5e4c445dd01928577a8f.ico",
-    "static/media/smile.svg": "/tomisite/static/media/smile.2f4a5b9c7cddad8f30a7370051109ff1.svg",
+    "static/media/smile.svg": "/tomisite/static/media/smile.45b54b9d335aea400da0859475daa434.svg",
     "index.html": "/tomisite/index.html",
     "static/media/find.svg": "/tomisite/static/media/find.303b87f499358979b1c66a3da1584e67.svg",
     "main.f012863c.css.map": "/tomisite/static/css/main.f012863c.css.map",
-    "main.ea4ccc05.js.map": "/tomisite/static/js/main.ea4ccc05.js.map"
+    "main.e3972594.js.map": "/tomisite/static/js/main.e3972594.js.map"
   },
   "entrypoints": [
     "static/css/main.f012863c.css",
-    "static/js/main.ea4ccc05.js"
+    "static/js/main.e3972594.js"
   ]
 }
