@@ -29,12 +29,38 @@ export default function C_abtme({ onClose, onOpenApp }) {
       </a>
       <p>Details on the Project that i will add soon</p>
       <div style={{ paddingLeft: '22px' }}>
-        <li style={{ marginBottom: '6px' }}>
+        <li>
           Motivation (i wanted to have a sensor in my room automatically switch
           spotify playback to the alexa in my room upon entry)
         </li>
         <li>description of codebase structure</li>
+        <div style={{ paddingLeft: '22px' }}>
+          <li>state machine (for navigating UI pages)</li>
+          <li>API Controller</li>
+          <li>
+            {' '}
+            <small>
+              images are not stored on the pico, they are kept locally on http
+              server host (my laptop) streamed to the pico over Wi-fi (to
+              interact with spotify playback in the first place wi-fi was
+              necessary, this approach is not overly complicated (though im open
+              to/exploring different ways to show the album covers. theres not
+              much need to store them even locally, but it helps them load
+              wayyyy quicker once they've been loaded once before))
+            </small>
+          </li>
+        </div>
         <li>physical assembly structure & process</li>
+        <div style={{ paddingLeft: '22px' }}>
+          <li>SPI Display integration</li>
+          <li>
+            Soldered, frameless POC protoype done... custom PCB coming soon?
+            <small>
+              alternatively i might attempt to salvage an old ipod frame and
+              program this into it!!
+            </small>
+          </li>
+        </div>
       </div>
     </Div>
   );
