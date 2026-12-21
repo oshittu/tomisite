@@ -37,6 +37,7 @@ import globe from 'assets/windowsIcons/309(32x32).png';
 import musicfolder from 'assets/windowsIcons/288(32x32).png';
 import reelfolder from 'assets/windowsIcons/551(32x32).png';
 import digitalfolder from 'assets/windowsIcons/358(32x32).png';
+import FDP from 'assets/tomipics/FDP.png';
 
 const gen = () => {
   let id = -1;
@@ -688,6 +689,11 @@ export const appSettings = {
           name: 'Spotify Controller',
           icon: musicfolder,
           app: 'SpotifyController',
+        },
+        {
+          name: 'Friendly Door Pal (DL)',
+          icon: FDP,
+          url: 'https://github.com/oshittu/FRIENDLYDOORPAL',
         },
       ],
     },
