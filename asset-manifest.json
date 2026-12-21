@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/tomisite/static/css/main.f012863c.css",
-    "main.js": "/tomisite/static/js/main.e3972594.js",
+    "main.js": "/tomisite/static/js/main.1940769b.js",
     "static/media/SpotifyControllerDemo.gif": "/tomisite/static/media/SpotifyControllerDemo.e4f36b14752136bf4840.gif",
     "static/media/beautifulwave.png": "/tomisite/static/media/beautifulwave.fc82e8b8af3c78264b19.png",
     "static/media/litmuslastday.jpg": "/tomisite/static/media/litmuslastday.5a90fde90b2a73a84f1e.jpg",
@@ -13,6 +13,7 @@
     "static/media/stage2spice.jpg": "/tomisite/static/media/stage2spice.ea20bd33bdedce7b7be3.jpg",
     "static/media/cutefortis.jpg": "/tomisite/static/media/cutefortis.b5ce6440dc82e6675688.jpg",
     "static/media/resume.pdf": "/tomisite/static/media/resume.699e2549be519c1ba2f0.pdf",
+    "static/media/FDP.png": "/tomisite/static/media/FDP.ad35b42c36b205a3a462.png",
     "static/media/stage2spice2.jpg": "/tomisite/static/media/stage2spice2.fdb98590b078e3b1b54d.jpg",
     "static/media/guitartunerLTSPICE.png": "/tomisite/static/media/guitartunerLTSPICE.be1b377cf67dab11af7f.png",
     "static/media/UBCOIEEE.png": "/tomisite/static/media/UBCOIEEE.1d83e5020881158a7644.png",
@@ -26,10 +27,10 @@
     "index.html": "/tomisite/index.html",
     "static/media/find.svg": "/tomisite/static/media/find.303b87f499358979b1c66a3da1584e67.svg",
     "main.f012863c.css.map": "/tomisite/static/css/main.f012863c.css.map",
-    "main.e3972594.js.map": "/tomisite/static/js/main.e3972594.js.map"
+    "main.1940769b.js.map": "/tomisite/static/js/main.1940769b.js.map"
   },
   "entrypoints": [
     "static/css/main.f012863c.css",
-    "static/js/main.e3972594.js"
+    "static/js/main.1940769b.js"
   ]
 }
